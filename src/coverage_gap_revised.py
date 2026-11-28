@@ -162,7 +162,7 @@ coverage_summary.to_csv(
 
 plt.figure(figsize=(10, 7))
 
-plt.scatter(
+grid_scatter = plt.scatter(
     grid_points[:, 0],
     grid_points[:, 1],
     c=grid_nearest_km,
@@ -185,6 +185,7 @@ plt.title(
     "Estimated Distance to Nearest EV Charging Station"
 )
 plt.colorbar(
+    grid_scatter,
     label="Nearest station distance (km)"
 )
 plt.legend()
